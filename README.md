@@ -8,7 +8,7 @@
   <a href="https://www.linkedin.com/in/medali-sekri-b09522344/" target="_blank">
     <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
   </a>
-  <a href="https://www.facebook.com/medali.sk.669285?locale=fr_FR" target="_blank">
+  <a href="https://www.facebook.com/medali.sk.1?locale=fr_FR" target="_blank">
     <img src="https://img.shields.io/static/v1?message=Facebook&logo=facebook&label=&color=1877F2&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="facebook logo"  />
   </a>
 </div>
@@ -29,7 +29,7 @@
 
 ###
 
-<p align="left">I'm Mohamed Ali Sekri from Tunisia<br><br>- 🔭 I’m working as Mobile and Web Developer.<br>📚 I'm currently learning Kotlin and Flutter.</p>
+<p align="left">I'm Mohamed Ali Sekri from Tunisia<br><br>- 🔭 I’m working as Mobile and Back-End Developer.<br>📚 I'm currently learning Django.</p>
 
 ###
 
@@ -53,7 +53,7 @@
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-original.svg" height="40" alt="django logo"  />
+ <img src="https://jsdelivr.net" width="120" alt="Django Logo">
 </div>
 
 ###
