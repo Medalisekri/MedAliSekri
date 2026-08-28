@@ -15,7 +15,7 @@
 
 ###
 
-<p align="left">I'm Mohamed Ali Sekri from Tunisia<br><br>- 🔭 I’m working as Mobile and Back-End Developer.<br>📚 I'm currently learning Django.</p>
+<p align="left">I'm Mohamed Ali Sekri from Tunisia<br><br>- 🔭 I’m working as Full Stack Mobile Developer.<br></p>
 
 ###
 
